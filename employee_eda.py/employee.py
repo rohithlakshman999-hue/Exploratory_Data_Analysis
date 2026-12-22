@@ -55,7 +55,7 @@ print(df.describe())
 print("\nCount in each department")
 print(df["Department"].value_counts())
 
-#unique - returns all the unique values of that column 
+#unique - returns all the unique values of each department 
 print("\nUnique Dept of that column")
 print(df["Department"].unique())
 
@@ -63,3 +63,23 @@ print(df["Department"].unique())
 print("\nUnique count ")
 print(df["Department"].nunique())
 
+#mean - average of the column values
+print("\nMean Value of salary")
+print("Average Salary : ",df["Salary"].mean())
+
+
+#max - max value of that column
+print("\n")
+print("Maximum Salary :",df["Salary"].max())
+
+#min - minimum value of that column 
+print("\n")
+print("Minimum Value :",df["Salary"].min())
+
+#sum - returns the total added value of that column
+print("\n")
+print("Total Salary :",df["Salary"].sum())
+
+#groupby - segregate the value according to each column type 
+print("\nEach Department Average Salary :")
+print(df.groupby("Department")["Salary"].mean())
