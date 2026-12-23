@@ -1,2 +1,5 @@
 # Exploratory_Data_Analysis
-Learning Data Analysis from scratch , using py libraries 
+PHASE 2 :
+        Explored all the pandas functions 
+        Worked with practical working of a sample raw dataset 
+
