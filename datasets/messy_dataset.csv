@@ -1,0 +1,17 @@
+
+Customer_ID,Name,Age,City,Purchase_Amount,Membership
+C101,Arun,25,Chennai,2500,Gold
+C102,Ravi,30,Bangalore,1800,Silver
+C103,Priya,,Chennai,3200,Gold
+C104,Kumar,28,Coimbatore,,Silver
+C105,Divya,35,Chennai,4500,Gold
+C106,Manoj,29,bangalore,2100,Silver
+C107,Anu,32,Coimbatore,3800,Gold
+C108,Rahul,27,Chennai,1500,Bronze
+C109,Meena,31,Bangalore,unknown,Silver
+C110,Arun,25,Chennai,2500,Gold
+C111,Sanjay,150,Coimbatore,2900,Gold
+C112,Kavi,26, chennai ,1700,Silver
+C113,John,,Bangalore,2200,Bronze
+C114,Preethi,24,Coimbatore,3100,gold
+C115,Vijay,33,Chennai,4000,Silver

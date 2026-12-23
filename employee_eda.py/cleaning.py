@@ -40,4 +40,37 @@ print("\n",df["Department"].value_counts()) # printing the corrected dataset
 
 
 
+#                                               NOW WE ARE GOING TO HANDLE TO MISSING VALUES AND FILL IT 
+#dataset before removing null values
+print 
+print(df.shape)
 
+df_without_null=df.dropna()
+
+#removing all null value rows
+print(df_without_null)
+
+#shape of the dataset after removing null values 
+print("\n",df_without_null.shape)
+
+
+# now we are going to fill or replace null values with the mean value of that column
+df_filled=df.copy() # copied the entire dataset fom sample
+
+df_filled["Age"]=df_filled["Age"].fillna(
+    df_filled["Age"].mean()
+)  # we have now replaced the null values with the mean value
+
+print("\nAges after filling null values with mean")
+print("\n",df_filled["Age"])
+
+
+#     Now we are going to handle duplicate values
+df_clean=df.copy()
+
+print("\nPrinting the number of duplicated data before removing duplicates")
+print(df_clean.duplicated().sum())
+
+df_clean=df_clean.drop_duplicates()   # drop_duplicated - removes the duplicated values in the column 
+print(df_clean.duplicated().sum())
+print(df_clean.shape)
